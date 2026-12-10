@@ -120,7 +120,7 @@ const config = {
 							},
 							{
 								label: "Open Source Courses",
-								to: "https://intro.opensauced.pizza/#/",
+								to: "https://learn.osscommunities.com/",
 							},
 						],
 					},
