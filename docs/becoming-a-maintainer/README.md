@@ -1,11 +1,11 @@
 ---
 id: Maintainer-README
-title: "Becoming a Maintainer with OpenSauced"
-sidebar_label: "Becoming a Maintainer"
-keywords: ["README", "Becoming a Maintainer with OpenSauced", "becoming an open source maintainer", "open source course", "open source course for beginners", "maintaining open source projects course", "maintaining open source projects course for beginners", "open source maintainers", "Open Source", "Open Source Community"]
+title: "Becoming a Maintainer"
+sidebar_label: "Course Overview"
+keywords: ["README", "Becoming a Maintainer", "becoming an open source maintainer", "open source course", "open source course for beginners", "maintaining open source projects course", "maintaining open source projects course for beginners", "open source maintainers", "Open Source", "Open Source Community"]
 ---
 
-Welcome to the Becoming a Maintainer Course with OpenSauced! This course is designed to provide you with an introduction to how to become an open source maintainer and guide you through the process of creating your open source project, working with contributors, and more.
+Welcome to the Becoming a Maintainer Course! This course is designed to provide you with an introduction to how to become an open source maintainer and guide you through the process of creating your open source project, working with contributors, and more.
 
 ## Course Overview
 
@@ -60,7 +60,7 @@ As this is the beginning of your open source maintainer journey, we've also prov
 
 ## Getting Started
 
-If you are taking this course on our GitHub repository, navigate to the [`intro.md` file](intro.md) to start the course. Alternatively, visit the [Becoming a Maintainer with OpenSauced on the website](https://opensauced.pizza/learn/becoming-a-maintainer/) and start reading!
+This course is available [on the website](https://learn.osscommunities.com/becoming-a-maintainer/) and [on GitHub](https://github.com/OpenSource-Communities/intro/tree/main/docs/becoming-a-maintainer). Wherever you're reading it, start with the first chapter: [Understanding the Role of an Open Source Maintainer](intro.md).
 
 :::tip
 
@@ -72,12 +72,10 @@ As you work through the course, we encourage you to experiment with the tools an
 
 ## Building Your Open Source Resume
 
-One of the unique features of this course is that it guides you to build your open source resume using OpenSauced. OpenSauced is a platform that helps you track and showcase your open source contributions, making it easier to get noticed by potential employers and collaborators.
-
-To learn more about using OpenSauced to build your open source project, check out the [Maintainers Guide to OpenSauced](https://opensauced.pizza/docs/maintainers/maintainers-guide-to-open-sauced/).
+Maintaining a project is experience worth showing. Your GitHub profile showcases your public projects, and you can pin the project you maintain there so that potential employers and collaborators can find it. Adding a profile README is another way to introduce yourself and your work.
 
 ---
 
-We hope you find this course informative and useful! If you have any questions or feedback, please don't hesitate to open an issue or reach out to us in the [Community](https://github.com/orgs/open-sauced/discussions).
+We hope you find this course informative and useful! If you have any questions or feedback, please don't hesitate to open an issue or reach out to us in the [Community](https://github.com/orgs/OpenSource-Communities/discussions).
 
 Happy learning and contributing!
